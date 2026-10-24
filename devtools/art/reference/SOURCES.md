@@ -12,5 +12,5 @@ Licences read on the file pages 2026-10-07.
 
 What was taken from them: a blunt rounded bow, a body about 2.6 m across, a dark sail forward of
 amidships rising about a metre over the deck, a tapering stern, skids; white with a dark sail.
-What is nfx's, from the brief: three viewports, the twin floods on a chin pod, the hold's hatch,
+What is the brief's: three viewports, the twin floods on a chin pod, the hold's hatch,
 two stern screws.

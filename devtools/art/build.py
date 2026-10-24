@@ -5,10 +5,10 @@ Run from the repository root:
 
     uv run --no-project --with numpy python devtools/art/build.py
 
-Everything it writes is committed; this script is the source of truth for those files. nfx's brief
-asked for a four-seat research sub with twin floods, a visible hold hatch and two stern props; Rusty
-(2026-10-07) wanted "more of a slick personal submersible, less of a military submarine" than its
-first, Alvin-like shape (D-0002). The model is our own. Copyright 2026 Rusty Shackleford and nfx.
+Everything it writes is committed; this script is the source of truth for those files. The brief
+asked for a four-seat research sub with twin floods, a visible hold hatch and two stern props; the
+ask of 2026-10-07 wanted "more of a slick personal submersible, less of a military submarine" than its
+first, Alvin-like shape (D-0002). The model is our own. Copyright 2026 Chunkworks.
 SPDX-License-Identifier: AGPL-3.0-or-later.
 
 The body and its bubble are a voxel shell (the shared minecraft mods/tools/bbgen/voxel.py): a low
@@ -303,7 +303,7 @@ HULL = [(-0.95, 0.95, 0.28, 2.20, 0.00, 3.20),     # the cabin and its bubble
 
 
 def submarine_profile(props: list[dict]) -> dict:
-    """The Explorer to Submersibles: slow, tough and heavy (nfx's numbers, in this protocol's terms)."""
+    """The Explorer to Submersibles: slow, tough and heavy (the brief's numbers, in this protocol's terms)."""
     return {
         # Top speed 0.011 * (1 - 0.048) / 0.048 = 0.22 blocks a tick, 4.4 a second.
         "properties": {"engineSpeed": 0.011, "friction": 0.016, "verticalSpeed": 0.08, "yawSpeed": 1.8,
@@ -334,7 +334,7 @@ CHASSIS_RECIPE = {
     "result": {"id": "vanillawheels:chassis", "count": 1, "components": CHASSIS},
 }
 
-# And the submarine itself, packed, from the hull and an engine: nfx's crafting table, no workshop.
+# And the submarine itself, packed, from the hull and an engine: the brief's crafting table, no workshop.
 # Only the Explorer's own chassis will do (another vehicle's is the same item).
 SUB_RECIPE = {
     "type": "minecraft:crafting_shapeless", "category": "misc",

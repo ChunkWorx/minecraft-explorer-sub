@@ -2,8 +2,8 @@
 
 A research submarine for [Submersibles](https://github.com/the-rusty-shackleford/minecraft-submersibles),
 the submarine protocol layered on [Vanilla Wheels](https://github.com/the-rusty-shackleford/minecraft-vanilla-wheels),
-on NeoForge 1.21.1: a slick personal submersible for four (Rusty's call over the first, Alvin-like
-shape: D-0002), on nfx's brief of twin floods, a visible hold hatch and two stern props, slow and
+on NeoForge 1.21.1: a slick personal submersible for four (a design call over the first, Alvin-like
+shape: D-0002), on the brief of twin floods, a visible hold hatch and two stern props, slow and
 tough. One block a metre: a low white hull 4.9 long under a glass bubble, two pontoons along its
 sides (5.3 to their ducts, 2.6 across), 2.2 to the bubble's crown. There is no Java in it: the
 submarine is two datapack profiles, a Blockbench mesh and a sound, and the protocols do the rest,
@@ -33,7 +33,7 @@ keys, fuel, paint and repairs in Vanilla Wheels'.
 
 - **The hull**, at a crafting table: steel blocks round three glass blocks and a chest
   (`S G S / G C G / S S S`).
-- **The submarine**: the hull and an engine at a crafting table give the packed Explorer (nfx's call:
+- **The submarine**: the hull and an engine at a crafting table give the packed Explorer (the brief's call:
   no workshop). Only the Explorer's own hull matches (the ingredient checks the chassis's
   `vanillawheels:vehicle` component through `neoforge:components`; every vehicle's hull is the same
   item). A Mechanic Lift builds one too, on land.
@@ -42,7 +42,7 @@ keys, fuel, paint and repairs in Vanilla Wheels'.
 ## Numbers
 
 In Submersibles' terms (`data/explorer_sub/submersibles/submarine/explorer.json`; its durability in
-`vanillawheels/vehicle/explorer.json`), from nfx's proposed stats:
+`vanillawheels/vehicle/explorer.json`), from the brief's proposed stats:
 
 | | |
 |---|---|
@@ -98,4 +98,4 @@ diving it, R at the crown's hatch, the fit-out's slots, the hold).
 
 ## License
 
-AGPL-3.0-or-later. Copyright Rusty Shackleford and nfx.
+AGPL-3.0-or-later. Copyright Chunkworks.
