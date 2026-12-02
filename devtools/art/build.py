@@ -11,7 +11,7 @@ ask of 2026-10-07 wanted "more of a slick personal submersible, less of a milita
 first, Alvin-like shape (D-0002). The model is our own. Copyright 2026 Chunkworks.
 SPDX-License-Identifier: AGPL-3.0-or-later.
 
-The body and its bubble are a voxel shell (the shared minecraft mods/tools/bbgen/voxel.py): a low
+The body and its bubble are a voxel shell (the shared chunkworx/tools/bbgen/voxel.py): a low
 superellipse hull swept along a rounded bow, a body and a tapering tail, under an ellipsoid bubble;
 hollow through the cabin, glazed wherever the bubble stands clear of the body, so the four aboard
 sit two by two looking out all round. Two graphite pontoons run along its sides, the floods in their
@@ -28,7 +28,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT.parent / "tools/bbgen"))
-import bbgen  # noqa: E402  (the shared Blockbench writer: minecraft mods/tools/bbgen)
+import bbgen  # noqa: E402  (the shared Blockbench writer: chunkworx/tools/bbgen)
 import voxel  # noqa: E402
 
 NS = "explorer_sub"
@@ -387,7 +387,7 @@ SOUND_SRC = ROOT / "devtools/art/sounds/src"
 def sounds() -> None:
     """The engine's loop, from the electric ferry's motor: see devtools/art/sounds/SOURCES.md. Needs ffmpeg and numpy (`--with numpy`)."""
     sys.path.insert(0, str(ROOT.parent / "tools/sound"))
-    import cutlib  # noqa: E402  (the shared cutter: minecraft mods/tools/sound)
+    import cutlib  # noqa: E402  (the shared cutter: chunkworx/tools/sound)
     start, length, fade = 58.57, 3.1104, 0.20
     cutlib.write_ogg(ASSETS / "sounds/engine.ogg",
                      cutlib.loop(SOUND_SRC / "528569-electric-ferry-motor.ogg", start, start + length + fade, fade, 0.8))

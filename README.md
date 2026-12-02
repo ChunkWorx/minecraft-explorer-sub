@@ -66,7 +66,7 @@ uv run --no-project --with numpy python devtools/art/build.py
 uv run --no-project --with numpy python devtools/art/build.py sounds    # needs ffmpeg
 ```
 
-The hull and its bubble are a voxel shell (the shared `minecraft mods/tools/bbgen/voxel.py`): a
+The hull and its bubble are a voxel shell (the shared `chunkworx/tools/bbgen/voxel.py`): a
 low superellipse section swept along a rounded bow, a body and a tail tapering between the pontoons,
 under an ellipsoid bubble, on a lattice of 2, 1 and 2 voxels (across, up, along), hollowed in three
 dimensions through the cabin, glazed wherever the bubble stands clear of the hull, merged into 540
